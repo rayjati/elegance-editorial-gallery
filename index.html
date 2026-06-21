@@ -1,0 +1,572 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ELEGANCE — Street Photography Journal</title>
+
+    <link href="./dist/output.css" rel="stylesheet" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+        background-color: #fbfbfa;
+        color: #1a1a1a;
+      }
+      .font-serif-editorial {
+        font-family: "Playfair Display", serif;
+      }
+    </style>
+  </head>
+  <body class="overflow-x-hidden relative">
+    <div
+      class="fixed inset-0 pointer-events-none z-50 opacity-[0.02] bg-[url('https://www.transparenttextures.com/patterns/asfalt-dark.png')]"
+    ></div>
+
+    <div
+      class="fixed bottom-6 left-1/2 -translate-x-1/2 bg-[#fbfbfa]/90 backdrop-blur-md border border-[#1A1A1A]/10 px-6 py-3 flex items-center gap-8 text-[11px] uppercase tracking-[0.2em] z-50 shadow-sm"
+    >
+      <a href="#" class="hover:text-[#8C7A6B] transition-colors"
+        >← Prev Spread</a
+      >
+      <span class="text-[#1A1A1A]/30">Index 01 // 03</span>
+      <a href="#" class="hover:text-[#8C7A6B] transition-colors"
+        >Next Spread →</a
+      >
+    </div>
+
+    <div
+      class="hidden xl:block fixed left-6 top-1/2 -translate-y-1/2 [writing-mode:vertical-lr] rotate-180 text-[10px] tracking-[0.3em] uppercase text-[#1A1A1A]/40 z-40 select-none"
+    >
+      Street & Documenting Journal — Vol. XII / Issue 01
+    </div>
+
+    <header class="border-b border-[#1A1A1A]/10 py-8 px-6 md:px-12">
+      <div
+        class="max-w-7xl mx-auto flex flex-col items-center justify-between gap-4 md:flex-row"
+      >
+        <span class="text-xs uppercase tracking-[0.2em] text-[#8C7A6B]"
+          >Issue 01 / Summer 2026</span
+        >
+        <h1
+          class="font-serif-editorial text-4xl md:text-5xl tracking-widest uppercase selection:bg-black selection:text-white"
+        >
+          ELEGANCE
+        </h1>
+        <nav
+          class="flex gap-6 text-xs uppercase tracking-widest text-[#1A1A1A]/70"
+          id="main-nav"
+        >
+          <a
+            href="#journal"
+            class="nav-link text-[#1A1A1A] transition-colors relative after:absolute after:bottom-0 after:left-0 after:w-full after:h-px after:bg-black after:scale-x-100 hover:after:scale-x-100 after:transition-transform"
+            >Journal</a
+          >
+          <a
+            href="#archive"
+            class="nav-link hover:text-[#1A1A1A] transition-colors relative after:absolute after:bottom-0 after:left-0 after:w-full after:h-px after:bg-black after:scale-x-0 hover:after:scale-x-100 after:transition-transform"
+            >Archive</a
+          >
+          <a
+            href="#about"
+            class="nav-link hover:text-[#1A1A1A] transition-colors relative after:absolute after:bottom-0 after:left-0 after:w-full after:h-px after:bg-black after:scale-x-0 hover:after:scale-x-100 after:transition-transform"
+            >About</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <div id="journal-content" class="tab-content">
+      <section class="max-w-7xl mx-auto px-6 md:px-12 py-12 md:py-24">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div
+            class="lg:col-span-5 z-10"
+            data-aos="fade-right"
+            data-aos-duration="1200"
+          >
+            <span
+              class="text-xs uppercase tracking-widest text-[#8C7A6B] block mb-4"
+              >— Featured Essay</span
+            >
+            <h2
+              class="font-serif-editorial text-5xl md:text-7xl leading-tight mb-6 italic tracking-tight"
+            >
+              Chasing Shadows
+            </h2>
+            <p
+              class="text-sm text-[#1A1A1A]/80 leading-relaxed max-w-md font-light"
+            >
+              Menangkap ritme fragmen kehidupan kota yang terisolasi di
+              sudut-sudut jalanan metropolitan. Sebuah esai visual tentang
+              geometri urban, kontras cahaya ekstrem, dan detak manusia yang tak
+              sengaja terekam kamera.
+            </p>
+          </div>
+          <div
+            class="lg:col-span-7 relative group"
+            data-aos="fade-up"
+            data-aos-duration="1200"
+            data-aos-delay="200"
+          >
+            <div
+              class="aspect-4/5 md:aspect-16/10 overflow-hidden bg-[#e5e5e5]"
+            >
+              <img
+                src="images/4.jpeg"
+                alt="Street Photography Hero"
+                class="w-full h-full object-cover grayscale transition-all duration-2000 ease-in-out scale-105 group-hover:scale-100 group-hover:grayscale-0"
+              />
+            </div>
+            <span
+              class="absolute bottom-4 right-4 text-[10px] uppercase tracking-widest text-white/90 bg-black/40 px-3 py-1.5 backdrop-blur-sm"
+            >
+              Captured by Ray Jati
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="max-w-7xl mx-auto px-6 md:px-12 py-12 border-t border-[#1A1A1A]/10"
+        data-aos="fade-up"
+      >
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-4 border-l border-black pl-6 py-2">
+            <p
+              class="font-serif-editorial text-3xl italic text-[#8C7A6B] leading-snug"
+            >
+              "Jalanan tidak pernah berbohong; ia menyimpan ribuan fiksi yang
+              jujur di setiap detiknya."
+            </p>
+          </div>
+          <div
+            class="lg:col-span-8 md:columns-2 gap-12 text-justify text-sm text-[#1A1A1A]/80 font-light leading-relaxed first-letter:text-6xl first-letter:font-serif-editorial first-letter:float-left first-letter:mr-3 first-letter:font-bold first-letter:text-black"
+          >
+            Fotografi jalanan adalah seni menangkap realitas tanpa rekayasa. Di
+            bawah kilatan cahaya matahari sore yang menembus celah gedung
+            pencakar langit, kota bertindak sebagai panggung sandiwara raksasa
+            di mana setiap pejalan kaki adalah aktor utamanya. Mengabadikan
+            momen-momen intim ini menuntut kesabaran tinggi serta intuisi yang
+            tajam untuk menekan tombol rana tepat sebelum keajaiban geometri
+            urban tersebut hilang selamanya ditelan hiruk-pikuk kota.
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="max-w-7xl mx-auto px-6 md:px-12 py-16 border-t border-[#1A1A1A]/10"
+      >
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-16">
+          <div
+            class="md:col-span-7 flex flex-col gap-4 relative"
+            data-aos="fade-up"
+          >
+            <div
+              class="text-8xl font-serif-editorial text-[#1A1A1A]/5 absolute -top-12 -left-4 z-0 select-none pointer-events-none"
+            >
+              001
+            </div>
+            <div
+              class="aspect-3/4 overflow-hidden bg-gray-100 relative group z-10"
+            >
+              <img
+                src="images/1.jpg"
+                alt="Urban Architecture"
+                class="w-full h-full object-cover grayscale transition-transform duration-1500 group-hover:scale-105"
+              />
+              <div
+                class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-8"
+              >
+                <p
+                  class="text-white font-serif-editorial text-xl italic translate-y-4 group-hover:translate-y-0 transition-transform duration-500"
+                >
+                  The Architecture of Solitude
+                </p>
+              </div>
+            </div>
+            <div class="flex flex-col mt-2 z-10">
+              <div class="flex justify-between items-baseline">
+                <h3 class="font-serif-editorial text-xl italic">
+                  01. Concrete Grid
+                </h3>
+                <span class="text-xs uppercase tracking-widest text-[#8C7A6B]"
+                  >Metropolis, 16:45 PM</span
+                >
+              </div>
+              <div
+                class="flex gap-3 text-[10px] font-mono tracking-wider text-[#1A1A1A]/40 uppercase mt-2"
+              >
+                <span>Leica Q2</span><span>•</span><span>28mm</span
+                ><span>•</span><span>f/2.8</span><span>•</span
+                ><span>1/500s</span><span>•</span><span>ISO 400</span>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="md:col-span-5 flex flex-col justify-between gap-16"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <div class="flex flex-col gap-4 relative">
+              <div
+                class="text-8xl font-serif-editorial text-[#1A1A1A]/5 absolute -top-12 -left-4 z-0 select-none pointer-events-none"
+              >
+                002
+              </div>
+              <div
+                class="aspect-square overflow-hidden bg-gray-100 relative group z-10"
+              >
+                <img
+                  src="images/3.jpg"
+                  alt="Street Crosswalk"
+                  class="w-full h-full object-cover grayscale-0 md:grayscale md:hover:grayscale-0 transition-all duration-1000"
+                />
+              </div>
+              <div class="mt-2 z-10">
+                <h3 class="font-serif-editorial text-xl mb-1">
+                  02. Neon Shadows
+                </h3>
+                <p
+                  class="text-xs text-[#1A1A1A]/60 leading-relaxed font-light mb-3"
+                >
+                  Sebuah kontras tajam siluet manusia di atas aspal basah pasca
+                  hujan badai. Kesunyian di tengah keramaian.
+                </p>
+                <div
+                  class="flex gap-3 text-[10px] font-mono tracking-wider text-[#1A1A1A]/40 uppercase"
+                >
+                  <span>Ricoh GR III</span><span>•</span><span>28mm</span
+                  ><span>•</span><span>f/4.0</span><span>•</span
+                  ><span>1/160s</span><span>•</span><span>ISO 800</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="border-t border-[#1A1A1A]/20 pt-6 hidden md:block">
+              <div
+                class="flex justify-between text-[10px] uppercase tracking-[0.2em] text-[#8C7A6B]"
+              >
+                <span>Printed In Bandung</span>
+                <span>Page 12 — 13</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="max-w-7xl mx-auto px-6 md:px-12 py-12 border-t border-[#1A1A1A]/10"
+        data-aos="fade-up"
+      >
+        <p class="text-[10px] uppercase tracking-[0.2em] text-[#8C7A6B] mb-6">
+          — RAW FILM STRIP / CONTACT SHEET 35MM
+        </p>
+        <div
+          class="grid grid-cols-3 md:grid-cols-6 gap-3 bg-[#141414] p-4 rounded-sm"
+        >
+          <div
+            class="aspect-square bg-gray-900 border border-black relative opacity-40 hover:opacity-100 transition-opacity overflow-hidden group"
+          >
+            <span
+              class="absolute top-1 left-1.5 text-[8px] text-yellow-600 font-mono z-10"
+              >01A</span
+            >
+            <img
+              src="images/2.jpg"
+              alt="Negative 1"
+              class="w-full h-full object-cover grayscale contrast-125 scale-105 group-hover:scale-100 transition-transform duration-500"
+            />
+          </div>
+
+          <div
+            class="aspect-square bg-gray-900 border border-red-700 relative opacity-100 overflow-hidden ring-2 ring-red-600/50"
+          >
+            <span
+              class="absolute top-1 left-1.5 text-[8px] text-red-500 font-mono z-10"
+              >02A • SM-01</span
+            >
+            <img
+              src="images/8.jpeg"
+              alt="Negative 2 Selected"
+              class="w-full h-full object-cover grayscale contrast-125"
+            />
+          </div>
+
+          <div
+            class="aspect-square bg-gray-900 border border-black relative opacity-40 hover:opacity-100 transition-opacity overflow-hidden group"
+          >
+            <span
+              class="absolute top-1 left-1.5 text-[8px] text-yellow-600 font-mono z-10"
+              >03A</span
+            >
+            <img
+              src="images/7.jpeg"
+              alt="Negative 3"
+              class="w-full h-full object-cover grayscale contrast-125 scale-105 group-hover:scale-100 transition-transform duration-500"
+            />
+          </div>
+
+          <div
+            class="aspect-square bg-gray-900 border border-red-700 relative opacity-100 overflow-hidden ring-2 ring-red-600/50"
+          >
+            <span
+              class="absolute top-1 left-1.5 text-[8px] text-red-500 font-mono z-10"
+              >04A • SM-02</span
+            >
+            <img
+              src="images/6.jpeg"
+              alt="Negative 4 Selected"
+              class="w-full h-full object-cover grayscale contrast-125"
+            />
+          </div>
+
+          <div
+            class="aspect-square bg-gray-900 border border-black relative opacity-40 hover:opacity-100 transition-opacity overflow-hidden group"
+          >
+            <span
+              class="absolute top-1 left-1.5 text-[8px] text-yellow-600 font-mono z-10"
+              >05A</span
+            >
+            <img
+              src="images/5.jpeg"
+              alt="Negative 5"
+              class="w-full h-full object-cover grayscale contrast-125 scale-105 group-hover:scale-100 transition-transform duration-500"
+            />
+          </div>
+
+          <div
+            class="aspect-square bg-gray-900 border border-black relative opacity-40 hover:opacity-100 transition-opacity overflow-hidden group"
+          >
+            <span
+              class="absolute top-1 left-1.5 text-[8px] text-yellow-600 font-mono z-10"
+              >06A</span
+            >
+            <img
+              src="images/2.jpg"
+              alt="Negative 6"
+              class="w-full h-full object-cover grayscale contrast-125 scale-105 group-hover:scale-100 transition-transform duration-500"
+            />
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div
+      id="archive-content"
+      class="tab-content hidden max-w-7xl mx-auto px-6 md:px-12 py-12 md:py-24"
+    >
+      <div
+        class="border-b border-black/10 pb-6 mb-12 flex flex-col md:flex-row justify-between items-baseline gap-4"
+      >
+        <h2 class="font-serif-editorial text-4xl md:text-5xl italic">
+          The Visual Index
+        </h2>
+        <span class="text-xs uppercase tracking-widest text-[#8C7A6B]"
+          >Total 12 Entries / 2025 — 2026</span
+        >
+      </div>
+
+      <div class="flex flex-col border-t border-black">
+        <div
+          class="grid grid-cols-1 md:grid-cols-12 py-6 border-b border-black/10 items-center group hover:bg-black/[0.02] transition-colors px-2"
+        >
+          <div class="md:col-span-2 text-xs font-mono text-[#1A1A1A]/40">
+            JUNE 2026
+          </div>
+          <div
+            class="md:col-span-6 font-serif-editorial text-xl italic group-hover:translate-x-2 transition-transform duration-300"
+          >
+            <a href="#">Chasing Shadows in West Java</a>
+          </div>
+          <div
+            class="md:col-span-3 text-xs uppercase tracking-widest text-[#8C7A6B]"
+          >
+            Street / Documenting
+          </div>
+          <div
+            class="md:col-span-1 text-right text-xs font-mono text-[#1A1A1A]/40"
+          >
+            01 — 13
+          </div>
+        </div>
+        <div
+          class="grid grid-cols-1 md:grid-cols-12 py-6 border-b border-black/10 items-center group hover:bg-black/[0.02] transition-colors px-2"
+        >
+          <div class="md:col-span-2 text-xs font-mono text-[#1A1A1A]/40">
+            JAN 2026
+          </div>
+          <div
+            class="md:col-span-6 font-serif-editorial text-xl italic group-hover:translate-x-2 transition-transform duration-300"
+          >
+            <a href="#">The Concrete Monoliths of Lembang</a>
+          </div>
+          <div
+            class="md:col-span-3 text-xs uppercase tracking-widest text-[#8C7A6B]"
+          >
+            Architectural Brutalism
+          </div>
+          <div
+            class="md:col-span-1 text-right text-xs font-mono text-[#1A1A1A]/40"
+          >
+            14 — 28
+          </div>
+        </div>
+        <div
+          class="grid grid-cols-1 md:grid-cols-12 py-6 border-b border-black/10 items-center group hover:bg-black/[0.02] transition-colors px-2"
+        >
+          <div class="md:col-span-2 text-xs font-mono text-[#1A1A1A]/40">
+            DEC 2025
+          </div>
+          <div
+            class="md:col-span-6 font-serif-editorial text-xl italic group-hover:translate-x-2 transition-transform duration-300"
+          >
+            <a href="#">Fragments of Midnight Neon</a>
+          </div>
+          <div
+            class="md:col-span-3 text-xs uppercase tracking-widest text-[#8C7A6B]"
+          >
+            Night Street / Noir
+          </div>
+          <div
+            class="md:col-span-1 text-right text-xs font-mono text-[#1A1A1A]/40"
+          >
+            29 — 42
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      id="about-content"
+      class="tab-content hidden max-w-7xl mx-auto px-6 md:px-12 py-12 md:py-24"
+    >
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+        <div class="lg:col-span-4 flex flex-col gap-4">
+          <div class="aspect-3/4 overflow-hidden bg-gray-200">
+            <img
+              src="images/4.jpeg"
+              alt="Ray Jati Kautsar"
+              class="w-full h-full object-cover grayscale"
+            />
+          </div>
+          <div
+            class="border-t border-black/20 pt-4 flex justify-between items-center text-[10px] font-mono text-[#1A1A1A]/50"
+          >
+            <span>FRONTEND & PHOTOGRAPHER</span>
+            <span>BASED IN BANDUNG</span>
+          </div>
+        </div>
+
+        <div class="lg:col-span-8 flex flex-col gap-8">
+          <span class="text-xs uppercase tracking-widest text-[#8C7A6B]"
+            >— Behind The Lens</span
+          >
+          <h2
+            class="font-serif-editorial text-4xl md:text-6xl tracking-tight leading-none"
+          >
+            Ray Jati Kautsar
+          </h2>
+          <p
+            class="font-serif-editorial text-2xl italic text-[#8C7A6B] leading-relaxed border-l-2 border-black pl-6"
+          >
+            Seorang praktisi IT & Web Developer yang memadukan presisi kode
+            pemrograman dengan estetika seni visual fotografi dokumenter.
+          </p>
+          <div
+            class="columns-1 md:columns-2 gap-8 text-sm text-[#1A1A1A]/80 font-light leading-relaxed text-justify"
+          >
+            Melalui eksplorasi geometri urban di wilayah Jawa Barat, saya
+            mendokumentasikan interaksi rapuh antara arsitektur beton yang kaku
+            dan pergerakan manusia yang dinamis. Proyek jurnal ini dibangun
+            menggunakan pondasi arsitektur frontend modern yang bersih, efisien,
+            serta dirancang untuk memberikan pengalaman membaca yang meditatif
+            dan imersif layaknya menyentuh lembaran kertas majalah fisik cetakan
+            premium.
+          </div>
+          <div
+            class="border-t border-black/10 pt-8 mt-4 flex gap-8 text-xs uppercase tracking-widest"
+          >
+            <a
+              href="https://github.com"
+              target="_blank"
+              class="text-black hover:text-[#8C7A6B] transition-colors"
+              >GitHub</a
+            >
+            <a
+              href="https://linkedin.com"
+              target="_blank"
+              class="text-black hover:text-[#8C7A6B] transition-colors"
+              >LinkedIn</a
+            >
+            <a
+              href="mailto:contact@example.com"
+              class="text-black hover:text-[#8C7A6B] transition-colors"
+              >Contact Email</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer
+      class="max-w-7xl mx-auto px-6 md:px-12 py-12 border-t border-[#1A1A1A]/10 text-center md:text-left mb-16"
+    >
+      <div
+        class="flex flex-col md:flex-row justify-between items-center gap-4 text-xs uppercase tracking-widest text-[#1A1A1A]/50"
+      >
+        <p>© 2026 ELEGANCE Journal. Crafted for Portfolio.</p>
+        <p class="font-serif-editorial italic text-sm text-black">Fin.</p>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 1200,
+        easing: "ease-out-cubic",
+        once: true,
+        offset: 100,
+      });
+
+      // JavaScript Tab Switcher Logic
+      document.querySelectorAll(".nav-link").forEach((link) => {
+        link.addEventListener("click", function (e) {
+          e.preventDefault();
+          const targetTab = this.getAttribute("href").substring(1);
+
+          document.querySelectorAll(".tab-content").forEach((content) => {
+            content.classList.add("hidden");
+          });
+
+          const activeContent = document.getElementById(`${targetTab}-content`);
+          if (activeContent) {
+            activeContent.classList.remove("hidden");
+          }
+
+          document.querySelectorAll(".nav-link").forEach((nav) => {
+            nav.classList.remove("text-[#1A1A1A]");
+            nav.classList.add("text-[#1A1A1A]/70", "hover:text-[#1A1A1A]");
+            nav.classList.replace("after:scale-x-100", "after:scale-x-0");
+          });
+
+          this.classList.add("text-[#1A1A1A]");
+          this.classList.remove("text-[#1A1A1A]/70");
+          this.classList.replace("after:scale-x-0", "after:scale-x-100");
+
+          setTimeout(() => {
+            AOS.refresh();
+          }, 50);
+
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      });
+    </script>
+  </body>
+</html>
